@@ -1,0 +1,298 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #f5f7fa;
+    color: #1a1f36;
+}
+
+.app {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0f172a;
+}
+
+.header-right {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.header-right i {
+    font-size: 20px;
+    color: #64748b;
+    cursor: pointer;
+}
+
+.user {
+    font-weight: 500;
+}
+
+/* Cards Row */
+.cards-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    font-size: 16px;
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+.card h3 i {
+    margin-right: 8px;
+}
+
+.card p {
+    margin: 8px 0;
+    color: #1e293b;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.badge.saver {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.trend-down {
+    color: #ef4444;
+}
+
+/* Risk Meter */
+.risk-meter {
+    background: #e2e8f0;
+    height: 8px;
+    border-radius: 4px;
+    margin: 12px 0;
+}
+
+.risk-level {
+    height: 100%;
+    border-radius: 4px;
+    width: 30%;
+}
+
+.risk-level.low {
+    background: #22c55e;
+}
+
+/* Section */
+.section {
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 30px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-header h2 {
+    font-size: 20px;
+}
+
+.section-header a {
+    color: #3b82f6;
+    text-decoration: none;
+}
+
+/* Recommendations */
+.recommendations {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.rec-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    gap: 16px;
+    position: relative;
+    transition: all 0.2s;
+}
+
+.rec-card:hover {
+    border-color: #cbd5e1;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.rec-icon {
+    font-size: 28px;
+}
+
+.rec-content {
+    flex: 1;
+}
+
+.rec-content h4 {
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.rec-content p {
+    color: #475569;
+    margin-bottom: 4px;
+}
+
+.rec-content small {
+    color: #64748b;
+    font-size: 12px;
+    display: block;
+    margin: 8px 0;
+}
+
+.rec-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.rec-priority {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    font-size: 12px;
+    color: #f59e0b;
+    font-weight: 600;
+}
+
+/* Buttons */
+.btn-primary {
+    background: #0f172a;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #cbd5e1;
+    padding: 8px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Chat Widget */
+.chat-widget {
+    margin-top: 16px;
+}
+
+.chat-messages {
+    background: #f8fafc;
+    border-radius: 12px;
+    padding: 16px;
+    min-height: 100px;
+    margin-bottom: 16px;
+}
+
+.message {
+    padding: 10px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.message.bot {
+    background: #e2e8f0;
+}
+
+.suggestions {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+.suggestion-chip {
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.chat-input {
+    display: flex;
+    gap: 12px;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.send-btn {
+    background: #0f172a;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .rec-card {
+        flex-direction: column;
+    }
+    
+    .rec-priority {
+        position: static;
+        margin-top: 8px;
+    }
+    
+    .cards-row {
+        grid-template-columns: 1fr;
+    }
+}
